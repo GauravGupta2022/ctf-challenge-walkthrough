@@ -10,4 +10,7 @@
 - For example, if the image was generated with CyberAI in December 31st, 2025, then the flag would be `cyber{cyberai_12_31_25}`
 - Hint: It's no longer on the website, but you can still find it elsewhere.
 ## My Solution
-- 
+- First, starting with the hint that the AI-generate image is no longer on the website, my gut-instinct would be to look up the website link on the [Internet Archive Wayback Machine](https://archive.org/) to check if it got saved there.
+<img width="1076" height="711" alt="Internet_Archive_ss" src="https://github.com/user-attachments/assets/4c11d4ae-b0c4-4ff4-928d-a96f26b1192d" />
+- In the archives, we can see 9 possible changes in 2026 for the website. We can look through all the possible saved instances of the website, and we'll see that the snapshots taken on April 11th and April 15th show the AI-generated image. 
+

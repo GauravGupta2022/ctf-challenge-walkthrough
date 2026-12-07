@@ -1,6 +1,6 @@
 # Write-Up for CTF Challenge
 ## Context & Sourcing
-- Challenge taken from UCLA's ACM Cyber Club
+- Challenge taken from the Cyber Academy Track from UCLA's ACM Cyber Club
 - Challenge name: misc/ehs-slop (written by Pierce)
 - [Link to challenge](https://platform.acmcyber.com/challs)
 ## Challenge Description

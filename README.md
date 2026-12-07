@@ -11,6 +11,8 @@
 - Hint: It's no longer on the website, but you can still find it elsewhere.
 ## My Solution
 - First, starting with the hint that the AI-generate image is no longer on the website, my gut-instinct would be to look up the website link on the [Internet Archive Wayback Machine](https://archive.org/) to check if it got saved there.
-<img width="1076" height="711" alt="Internet_Archive_ss" src="https://github.com/user-attachments/assets/4c11d4ae-b0c4-4ff4-928d-a96f26b1192d" />
-- In the archives, we can see 9 possible changes in 2026 for the website. We can look through all the possible saved instances of the website, and we'll see that the snapshots taken on April 11th and April 15th show the AI-generated image. 
+<img width="500" alt="Internet_Archive_ss" src="https://github.com/user-attachments/assets/4c11d4ae-b0c4-4ff4-928d-a96f26b1192d" />
+- In the archives, we can see 9 possible changes in 2026 for the website. We can look through all the possible saved instances of the website, and we'll see that the snapshots taken on [April 11th](https://web.archive.org/web/20260411213551/https://ehs.ucla.edu/special-event-permits) and [April 15th](https://web.archive.org/web/20260415093645/https://ehs.ucla.edu/special-event-permits) show the AI-generated image.
+- 
+- 
 
